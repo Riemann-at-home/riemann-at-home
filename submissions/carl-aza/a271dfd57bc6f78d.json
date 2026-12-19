@@ -1,0 +1,26 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.5.0",
+  "proof": "300k",
+  "source_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "build_folder": "/opt/riemann-at-home/grh",
+  "build_id": "a271dfd57bc6f78d",
+  "machine": {
+    "os": "Linux 6.18.58.1-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "cpu": "Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz",
+    "cores": 4
+  },
+  "started": "2026-11-27T05:57:32Z",
+  "recorded": "2026-12-19T17:40:17Z",
+  "busy_seconds": 1898460,
+  "modules_compiled": 562,
+  "bitmap_b64": "H4sIAAAAAAAC//v/Hyeo//f/33+8oP58J0eDiANDdy0DA8uJHg4HFodDD4WZEhicOBgYEhgaGBp+ezQ5iLAAAGPxVfllAAAA",
+  "olean_digest": "9e7b69d4a85bc16f86d064c21e0a2f6780d21e94f4b5a2284dc5da231c13dcec",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "display_name": "Carl Aza"
+}
