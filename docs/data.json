@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T05:02:14Z",
+ "generated": "2026-12-23T05:17:02Z",
  "n": 175187,
  "libraries": [
   [
@@ -2991,7 +2991,7 @@
    "since": "2026-12-22T06:08:30Z",
    "proofs": {
     "300k": {
-     "modules": 139,
+     "modules": 140,
      "n": 803,
      "whole": false,
      "finished": null,
@@ -3262,11 +3262,11 @@
   }
  ],
  "latest": {
-  "name": "darrina",
-  "who": "darrina",
-  "modules": 139,
-  "recorded": "2026-12-23T04:57:31Z",
-  "machine": "Linux 6.18.60+rpt-rpi-2712",
+  "name": "Carl Aza",
+  "who": null,
+  "modules": 648,
+  "recorded": "2026-12-23T05:16:03Z",
+  "machine": "Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz",
   "proof": "300k"
  },
  "running": [
@@ -3307,7 +3307,7 @@
    "who": null,
    "machine": "Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz",
    "modules": 648,
-   "recorded": "2026-12-23T04:54:33Z",
+   "recorded": "2026-12-23T05:16:03Z",
    "proof": "300k"
   },
   {
@@ -3345,8 +3345,8 @@
    "who": "darrina",
    "build_id": "ca22869201f1d5b4",
    "machine": "Linux 6.18.60+rpt-rpi-2712",
-   "modules": 139,
-   "recorded": "2026-12-23T04:57:31Z",
+   "modules": 140,
+   "recorded": "2026-12-23T05:07:38Z",
    "proof": "300k"
   },
   {
@@ -5819,7 +5819,7 @@
   }
  ],
  "recent": {
-  "since": "2026-12-23T04:47:17Z",
+  "since": "2026-12-23T05:02:14Z",
   "gaps": []
  }
 }
