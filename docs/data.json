@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:21:26Z",
+ "generated": "2026-12-25T22:43:30Z",
  "n": 175187,
  "libraries": [
   [
@@ -2991,7 +2991,7 @@
    "since": "2026-12-22T06:08:30Z",
    "proofs": {
     "300k": {
-     "modules": 674,
+     "modules": 678,
      "n": 803,
      "whole": false,
      "finished": null,
@@ -3262,11 +3262,11 @@
   }
  ],
  "latest": {
-  "name": "Carl Aza",
-  "who": null,
-  "modules": 759,
-  "recorded": "2026-12-25T22:14:59Z",
-  "machine": "Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz",
+  "name": "darrina",
+  "who": "darrina",
+  "modules": 678,
+  "recorded": "2026-12-25T22:36:11Z",
+  "machine": "Linux 6.18.60+rpt-rpi-2712",
   "proof": "300k"
  },
  "running": [
@@ -3315,8 +3315,8 @@
    "who": "darrina",
    "build_id": "ca22869201f1d5b4",
    "machine": "Linux 6.18.60+rpt-rpi-2712",
-   "modules": 674,
-   "recorded": "2026-12-25T22:14:36Z",
+   "modules": 678,
+   "recorded": "2026-12-25T22:36:11Z",
    "proof": "300k"
   },
   {
@@ -5819,7 +5819,7 @@
   }
  ],
  "recent": {
-  "since": "2026-12-25T22:06:29Z",
+  "since": "2026-12-25T22:21:26Z",
   "gaps": []
  }
 }
