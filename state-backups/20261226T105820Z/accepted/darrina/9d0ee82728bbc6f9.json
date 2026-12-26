@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.5.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "9d0ee82728bbc6f9",
+  "machine": {
+    "os": "Linux 6.18.60+rpt-rpi-2712",
+    "arch": "aarch64",
+    "cpu": "",
+    "cores": 4
+  },
+  "started": "2026-12-26T08:52:20Z",
+  "recorded": "2026-12-26T10:54:31Z",
+  "busy_seconds": 7331,
+  "modules_compiled": 41,
+  "bitmap_b64": "H4sIAAAAAAAC/+3ZOQrDMBAF0PFCUGlMDuCj+GguU/oIOWpIF0wKCy8I+71OYtR8ptFMBAAAAAAAAAAAAAAAAAC5ahFQkjazfsp/0kv5jp0CAABcxhiRVk0zkqwOk54y4Lrt/e9ykgtbzU23uKmEUooq2i5F/R04PqQBFPb1iXg3P4ed5WyJX6srByucs30A+9VPLYtVAAA=",
+  "olean_digest": "73a403e6ee650de047c8c08cf32e756c793df913504516a50b244a03fda81ce8",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}
