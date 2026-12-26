@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:11:48Z",
+ "generated": "2026-12-26T01:26:52Z",
  "n": 175187,
  "libraries": [
   [
@@ -2991,7 +2991,7 @@
    "since": "2026-12-22T06:08:30Z",
    "proofs": {
     "300k": {
-     "modules": 705,
+     "modules": 709,
      "n": 803,
      "whole": false,
      "finished": null,
@@ -3264,8 +3264,8 @@
  "latest": {
   "name": "darrina",
   "who": "darrina",
-  "modules": 705,
-  "recorded": "2026-12-26T01:08:22Z",
+  "modules": 709,
+  "recorded": "2026-12-26T01:18:29Z",
   "machine": "Linux 6.18.60+rpt-rpi-2712",
   "proof": "300k"
  },
@@ -3315,8 +3315,8 @@
    "who": "darrina",
    "build_id": "ca22869201f1d5b4",
    "machine": "Linux 6.18.60+rpt-rpi-2712",
-   "modules": 705,
-   "recorded": "2026-12-26T01:08:22Z",
+   "modules": 709,
+   "recorded": "2026-12-26T01:18:29Z",
    "proof": "300k"
   },
   {
@@ -5819,7 +5819,7 @@
   }
  ],
  "recent": {
-  "since": "2026-12-26T00:57:01Z",
+  "since": "2026-12-26T01:11:48Z",
   "gaps": []
  }
 }
