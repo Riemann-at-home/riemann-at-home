@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:37:21Z",
+ "generated": "2026-12-26T08:59:27Z",
  "n": 175187,
  "libraries": [
   [
@@ -73,7 +73,7 @@
    "source": {
     "source_commit": "72fead102f663d5c7a407964a13dc0cf9d977207"
    },
-   "whole_proofs": 67
+   "whole_proofs": 68
   },
   "erh": {
    "label": "ERH",
@@ -1760,6 +1760,49 @@
    "first_whole_proof_rank": 14
   },
   {
+   "name": "darrina",
+   "who": "darrina",
+   "level": 1,
+   "modules": 0,
+   "whole_proof": false,
+   "build_hours": null,
+   "finished": null,
+   "validated_at": null,
+   "machine": "Linux 6.18.60+rpt-rpi-2712",
+   "computers": 2,
+   "since": "2026-12-22T06:08:30Z",
+   "proofs": {
+    "300k": {
+     "modules": 803,
+     "n": 803,
+     "whole": true,
+     "finished": "2026-12-26T08:52:08Z",
+     "build_hours": 92.424444,
+     "build_seconds": 332728,
+     "best_seconds": 332728,
+     "best_machine": "Linux 6.18.60+rpt-rpi-2712",
+     "computers": 1,
+     "rank": 68,
+     "machine": "Linux 6.18.60+rpt-rpi-2712"
+    },
+    "erh": {
+     "modules": 1081,
+     "n": 1081,
+     "whole": true,
+     "finished": "2026-12-22T12:18:55Z",
+     "build_hours": 6.009444,
+     "build_seconds": 21634,
+     "best_seconds": 21634,
+     "best_machine": "Linux 6.18.60+rpt-rpi-2712",
+     "computers": 1,
+     "rank": 2,
+     "machine": "Linux 6.18.60+rpt-rpi-2712"
+    }
+   },
+   "tier": "300k+erh",
+   "first_whole_proof_rank": null
+  },
+  {
    "name": "VoX",
    "who": "VoX",
    "level": 1,
@@ -2978,49 +3021,6 @@
    "first_whole_proof_rank": null
   },
   {
-   "name": "darrina",
-   "who": "darrina",
-   "level": 1,
-   "modules": 0,
-   "whole_proof": false,
-   "build_hours": null,
-   "finished": null,
-   "validated_at": null,
-   "machine": "Linux 6.18.60+rpt-rpi-2712",
-   "computers": 2,
-   "since": "2026-12-22T06:08:30Z",
-   "proofs": {
-    "300k": {
-     "modules": 801,
-     "n": 803,
-     "whole": false,
-     "finished": null,
-     "build_hours": null,
-     "build_seconds": null,
-     "best_seconds": null,
-     "best_machine": null,
-     "computers": 1,
-     "rank": null,
-     "machine": "Linux 6.18.60+rpt-rpi-2712"
-    },
-    "erh": {
-     "modules": 1081,
-     "n": 1081,
-     "whole": true,
-     "finished": "2026-12-22T12:18:55Z",
-     "build_hours": 6.009444,
-     "build_seconds": 21634,
-     "best_seconds": 21634,
-     "best_machine": "Linux 6.18.60+rpt-rpi-2712",
-     "computers": 1,
-     "rank": 2,
-     "machine": "Linux 6.18.60+rpt-rpi-2712"
-    }
-   },
-   "tier": "erh",
-   "first_whole_proof_rank": null
-  },
-  {
    "name": "framiere",
    "who": "framiere",
    "level": 1,
@@ -3264,8 +3264,8 @@
  "latest": {
   "name": "darrina",
   "who": "darrina",
-  "modules": 801,
-  "recorded": "2026-12-26T08:34:32Z",
+  "modules": 803,
+  "recorded": "2026-12-26T08:52:08Z",
   "machine": "Linux 6.18.60+rpt-rpi-2712",
   "proof": "300k"
  },
@@ -3301,15 +3301,6 @@
     "left_seconds": null,
     "peak_memory_gb": 50.0
    }
-  },
-  {
-   "name": "darrina",
-   "who": "darrina",
-   "build_id": "ca22869201f1d5b4",
-   "machine": "Linux 6.18.60+rpt-rpi-2712",
-   "modules": 801,
-   "recorded": "2026-12-26T08:34:32Z",
-   "proof": "300k"
   },
   {
    "name": "Carl Aza",
@@ -4978,6 +4969,10 @@
    "first_finished": "2026-12-22T12:18:55Z",
    "badges": [
     {
+     "kind": "300k",
+     "label": "300K BUILT"
+    },
+    {
      "kind": "erh",
      "label": "ERH BUILT"
     }
@@ -5819,7 +5814,7 @@
   }
  ],
  "recent": {
-  "since": "2026-12-26T08:22:13Z",
+  "since": "2026-12-26T08:37:21Z",
   "gaps": []
  }
 }
