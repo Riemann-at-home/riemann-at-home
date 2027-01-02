@@ -1,0 +1,34 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.5.0",
+  "proof": "erh",
+  "source_commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "build_folder": "/opt/riemann-at-home/erh",
+  "build_id": "0ca511f867d8eac9",
+  "machine": {
+    "os": "Linux 6.6.87.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "cpu": "Intel(R) Core(TM) i7-14700K",
+    "cores": 28
+  },
+  "started": "2026-12-30T15:18:12Z",
+  "recorded": "2026-12-30T15:24:52Z",
+  "busy_seconds": 307,
+  "modules_compiled": 1081,
+  "bitmap_b64": "H4sIAAAAAAACA/v/f1AARgDU9Ak4iAAAAA==",
+  "olean_digest": "0fc46400bfc8a885048f7ede036eac3823f35c3e490e2beed8fcf63b3e436d17",
+  "whole_proof": true,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "final": false,
+  "display_name": "Alessandro Marchetti",
+  "export_sha256": "496f3f5c8d6c1e6eabbbbdccc66b1eeece90d519477a00db25fe74515adb46ea",
+  "export_bytes": 1409299652,
+  "export_exporter": "lean4export v4.34.0",
+  "export_fast_exit": true
+}
